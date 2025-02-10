@@ -16,3 +16,7 @@ npm install custom-login-react
 * Customizable background and button colors.
 * Supports login and registration forms.
 * Easy to integrate with React projects.
+
+## License
+
+**MIT License**
