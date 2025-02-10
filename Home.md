@@ -20,3 +20,6 @@ npm install custom-login-react
 ## License
 
 **MIT License**
+
+
+[Example Usage](Example)
